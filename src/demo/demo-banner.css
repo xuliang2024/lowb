@@ -1,0 +1,72 @@
+.oss-demo-banner {
+  background: linear-gradient(90deg, #081935 0%, #0f2c5c 55%, #081935 100%);
+  color: #e6f0ff;
+  border-bottom: 1px solid rgba(99, 179, 255, 0.25);
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.oss-demo-banner-inner {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 8px 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.oss-demo-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: rgba(65, 217, 255, 0.16);
+  border: 1px solid rgba(65, 217, 255, 0.45);
+  color: #7ee7ff;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  flex-shrink: 0;
+}
+
+.oss-demo-text {
+  flex: 1 1 260px;
+  color: #d6e6ff;
+}
+
+.oss-demo-text strong {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.oss-demo-cta {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 11px;
+  border-radius: 6px;
+  background: #227bff;
+  color: #ffffff !important;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 0.15s ease;
+}
+
+.oss-demo-cta:hover {
+  background: #3a8dff;
+}
+
+.oss-demo-close {
+  border: none;
+  background: transparent;
+  color: rgba(214, 230, 255, 0.72);
+  font-size: 18px;
+  line-height: 1;
+  padding: 2px 6px;
+  cursor: pointer;
+}
+
+.oss-demo-close:hover {
+  color: #ffffff;
+}

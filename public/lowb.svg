@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <title>Lowb.cc 行情</title>
+  <defs>
+    <linearGradient id="plumage" x2="0" y2="1">
+      <stop stop-color="#41d9ff"/>
+      <stop offset=".52" stop-color="#227bff"/>
+      <stop offset="1" stop-color="#1947d4"/>
+    </linearGradient>
+    <linearGradient id="brow" x2="0" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset="1" stop-color="#bceaff"/>
+    </linearGradient>
+    <g id="eye">
+      <circle cx="24" cy="37" r="16" fill="#081a45"/>
+      <circle cx="24" cy="37" r="11.6" fill="#ffce4b"/>
+      <circle cx="25.5" cy="36" r="7.4" fill="#071833"/>
+      <circle cx="28" cy="33" r="2.5" fill="#fff"/>
+    </g>
+  </defs>
+  <path fill="url(#plumage)" d="M3 4 21 12Q40 4 59 12L77 4 74 27C81 49 67 66 40 77 13 66-1 49 6 27Z"/>
+  <path fill="#174edb" d="M3 4 28 15 40 32 52 15 77 4 62 35H18Z"/>
+  <path fill="#9deaff" d="M30 13Q40 10 50 13L40 24Z"/>
+  <path fill="#093595" d="M10 42Q11 58 40 73 69 58 70 42Z"/>
+  <path fill="#5fccff" d="m25 53 15 14 15-14Z"/>
+  <path fill="url(#brow)" d="M2 12C17 19 26 13 40 28 54 13 63 19 78 12L72 28C81 47 60 69 40 53 20 69-1 47 8 28Z"/>
+  <use href="#eye"/>
+  <use href="#eye" transform="translate(80 0) scale(-1 1)"/>
+  <path fill="#ffbe2e" d="m40 43 6 6-6 10-6-10Z"/>
+  <path fill="#ffe99c" d="m40 43 6 6H34Z"/>
+</svg>

@@ -1,0 +1,233 @@
+/* 全站统一轻量自定义下拉菜单 */
+
+.select-menu {
+  position: relative;
+  display: inline-flex;
+  max-width: 100%;
+  min-width: 0;
+}
+
+.select-menu.is-full {
+  display: flex;
+  width: 100%;
+}
+
+.select-menu-trigger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  max-width: 100%;
+  min-width: 0;
+  border: 1px solid var(--border-strong);
+  border-radius: 9px;
+  background: var(--surface);
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: border-color 0.14s ease, background-color 0.14s ease, color 0.14s ease,
+    box-shadow 0.14s ease;
+}
+
+.select-menu.is-full .select-menu-trigger {
+  width: 100%;
+}
+
+.select-menu.size-sm .select-menu-trigger {
+  height: 34px;
+  padding: 0 10px 0 11px;
+  border-radius: 8px;
+}
+
+.select-menu.size-md .select-menu-trigger {
+  height: 36px;
+  padding: 0 10px 0 12px;
+}
+
+.select-menu.size-lg .select-menu-trigger {
+  height: 40px;
+  padding: 0 11px 0 12px;
+}
+
+.select-menu-trigger:hover {
+  border-color: #93b4f8;
+  background: #fbfdff;
+}
+
+.select-menu-trigger:focus:not(:focus-visible) {
+  outline: none;
+}
+
+.select-menu-trigger:focus-visible {
+  outline: none;
+  border-color: var(--brand);
+  box-shadow: 0 0 0 3px rgba(34, 95, 242, 0.16);
+}
+
+.select-menu-trigger.is-open {
+  border-color: #abc7ff;
+  background: var(--brand-soft);
+  color: var(--brand);
+  box-shadow: 0 0 0 3px rgba(34, 95, 242, 0.1);
+}
+
+.select-menu-value {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+
+.select-menu-label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.select-menu-prefix {
+  color: #74849c;
+  flex: none;
+  transition: color 0.14s ease;
+}
+
+.select-menu-chevron {
+  color: #74849c;
+  flex: none;
+  transition: transform 0.16s ease, color 0.14s ease;
+}
+
+.select-menu-trigger:hover .select-menu-prefix,
+.select-menu-trigger:hover .select-menu-chevron {
+  color: var(--brand);
+}
+
+.select-menu-trigger.is-open .select-menu-prefix,
+.select-menu-trigger.is-open .select-menu-chevron {
+  color: var(--brand);
+}
+
+.select-menu-trigger.is-open .select-menu-chevron {
+  transform: rotate(180deg);
+}
+
+/* 弹层菜单（Portal 到 body，避免被父容器 overflow: hidden 裁剪） */
+.select-menu-popover {
+  position: fixed;
+  z-index: 90;
+  max-width: calc(100vw - 16px);
+  max-height: min(320px, calc(100dvh - 24px));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  padding: 5px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.12), 0 2px 6px rgba(15, 23, 42, 0.04);
+  transform-origin: top center;
+  animation: selectMenuIn 0.12s ease-out;
+}
+
+.select-menu-popover.is-above {
+  transform-origin: bottom center;
+  animation-name: selectMenuInAbove;
+}
+
+@keyframes selectMenuIn {
+  from {
+    opacity: 0;
+    transform: translateY(-4px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes selectMenuInAbove {
+  from {
+    opacity: 0;
+    transform: translateY(4px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.select-menu-option {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 36px;
+  padding: 7px 10px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.35;
+  text-align: left;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 0.1s ease, color 0.1s ease;
+}
+
+.select-menu-option + .select-menu-option {
+  margin-top: 2px;
+}
+
+.select-menu-option-label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.select-menu-option:hover,
+.select-menu-option.is-active {
+  background: var(--surface-alt);
+}
+
+.select-menu-option.is-selected {
+  background: var(--brand-soft);
+  color: var(--brand);
+  font-weight: 600;
+}
+
+.select-menu-option.is-selected:hover,
+.select-menu-option.is-selected.is-active {
+  background: #e4eeff;
+}
+
+.select-menu-check {
+  color: var(--brand);
+  flex: none;
+}
+
+@media (max-width: 720px) {
+  .select-menu.size-sm .select-menu-trigger,
+  .select-menu.size-md .select-menu-trigger {
+    min-height: 38px;
+  }
+
+  .select-menu-option {
+    min-height: 40px;
+    font-size: 13.5px;
+    padding: 8px 11px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .select-menu-popover,
+  .select-menu-trigger,
+  .select-menu-chevron,
+  .select-menu-option {
+    animation: none;
+    transition: none;
+  }
+}

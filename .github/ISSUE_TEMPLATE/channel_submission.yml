@@ -1,0 +1,32 @@
+name: 渠道 / 小店 / 中转站收录反馈
+description: 建议新增收录或反馈错误/下架渠道（推荐优先使用 lowb.cc 右上角“提交收录”）
+title: "[Channel]: "
+labels: ["channel"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        💡 **更快方式**：访问 [https://lowb.cc](https://lowb.cc) 点击右上角 **“提交收录”** 可自动校验并进入队列。如遇提交异常、需要纠错或批量建议，可在此提交。
+  - type: dropdown
+    id: entity_type
+    attributes:
+      label: 渠道类型
+      options:
+        - 自助小店 / 发卡站
+        - API 中转站
+        - 货源供应商 / 公开频道
+        - 已有收录纠错 / 下架反馈
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: 公开站点 URL
+      placeholder: https://example.com
+    validations:
+      required: true
+  - type: textarea
+    id: note
+    attributes:
+      label: 补充说明
+      description: 简述主营品类、支持系统或需要修正的具体信息（请勿填写私人隐私）。

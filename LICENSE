@@ -1,0 +1,121 @@
+Lowb.cc Source Available License 1.0
+
+Copyright (c) 2026 Lowb.cc contributors.
+
+This license is a source-available license. It is not an open source
+license as defined by the Open Source Initiative, because it restricts
+commercial hosting and competitive public services.
+
+1. Definitions
+
+"Lowb" means the frontend source code, CLI distribution scripts,
+documentation, examples, configuration, and other materials distributed
+in this repository, unless a file states otherwise.
+
+"Licensor" means the Lowb.cc project maintainers and other copyright
+holders of Lowb.
+
+"Official Service" means the Lowb.cc service operated by the Licensor,
+including https://lowb.cc and official project accounts or domains.
+
+"Commercial Use" means any use intended for commercial advantage,
+monetization, business operations, customer service, paid services,
+advertising, affiliate revenue, sponsorship, lead generation, resale,
+or other revenue-generating activity.
+
+"Public Hosted Service" means any website, SaaS, hosted application,
+API, crawler service, data service, comparison site, navigation site,
+or similar service made available to third parties over a network,
+whether access is paid or free.
+
+"Competitive Service" means any Public Hosted Service that is the same
+as or substantially similar to Lowb.cc's product positioning, including
+AI account/subscription price comparison, self-service shop aggregation,
+API relay uptime monitoring, supplier directory, price history radar,
+or related market data aggregation services.
+
+2. Permitted Use
+
+Subject to this license, you may:
+
+- Read and study the source code.
+- Copy, fork, and modify the source code for personal learning,
+  research, evaluation, and local development.
+- Run Lowb locally for your own personal use.
+- Deploy Lowb inside your own organization for internal, non-commercial
+  use.
+- Use the distributed `lowb` CLI and Agent Skill to query public market
+  data for personal or internal engineering research under normal rate
+  limits.
+- Publish non-commercial patches or pull requests back to the official
+  repository.
+- Use small excerpts of code or documentation for commentary, review,
+  or education with attribution.
+
+3. Restrictions
+
+Without prior written permission from the Licensor, you may not:
+
+- Use Lowb, a modified version of Lowb, or a derivative work of Lowb
+  for Commercial Use.
+- Operate Lowb, a modified version of Lowb, or a derivative work of
+  Lowb as a Public Hosted Service.
+- Operate a Competitive Service based on Lowb.
+- Proxy, re-skin, white-label, or wrap the Official Service API
+  (https://lowb.cc/api/v1/public/*) to power a third-party public
+  website, app, or paid service.
+- Add advertising, affiliate links, sponsored placements, paid traffic
+  routing, paid listings, paid data access, paid membership, or other
+  monetization to a deployment based on Lowb.
+- Resell, rent, sublicense, or offer Lowb as part of a commercial
+  product or service.
+- Remove or hide copyright, license, attribution, or official project
+  notices from Lowb.
+- Present any fork, mirror, hosted copy, derivative service, or
+  modified version as the Official Service.
+
+4. Brand, Data, and Content
+
+This license applies to the software code in this repository. It does
+not grant any rights to use the Lowb.cc name, logo, icon, domain name,
+visual identity, screenshots, production data, collected shop or relay
+lists, raw or normalized product offers, pricing history, stock logs,
+uptime probes, user reviews, or editorial copy except as explicitly
+allowed in DATA_LICENSE.md and TRADEMARKS.md.
+
+5. Contributions
+
+By submitting a contribution to the official repository, you represent
+that you have the right to submit it and you grant the Licensor a
+perpetual, worldwide, non-exclusive, royalty-free license to use,
+reproduce, modify, distribute, publicly perform, publicly display,
+operate, and sublicense your contribution as part of Lowb, including
+as part of the Official Service and any future official or commercial
+licensing.
+
+6. Third-Party Materials
+
+Third-party dependencies and materials included in or referenced by
+Lowb remain governed by their own licenses.
+
+7. Commercial Permission
+
+For commercial deployment, hosted services, API data licensing,
+sponsorship, or other commercial arrangements, please contact the
+project maintainers via GitHub Issues or Discussions at:
+
+https://github.com/xuliang2024/lowb
+
+8. Termination
+
+If you violate this license, your rights under this license terminate
+automatically. The Licensor may reinstate rights in writing after the
+violation is cured.
+
+9. No Warranty
+
+Lowb is provided "as is", without warranty of any kind, express or
+implied, including but not limited to warranties of merchantability,
+fitness for a particular purpose, non-infringement, availability,
+accuracy, or reliability. You are responsible for your own use of Lowb
+and any deployment, modification, or decision based on it.

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 🌐 访问 Lowb.cc 官方行情主站
+    url: https://lowb.cc/?utm_source=github&utm_medium=issue_chooser&utm_campaign=lowb
+    about: 实时查询 39,500+ AI 账号与数字商品报价、90 天价格历史、小店榜与 API 中转站监测
+  - name: ⚡ 一键安装 Lowb CLI（Claude Code / Codex / Cursor）
+    url: https://lowb.cc/cli?utm_source=github&utm_medium=issue_chooser&utm_campaign=lowb
+    about: 查看单文件零依赖 CLI 与 AI Agent 采购 Skill 接入说明

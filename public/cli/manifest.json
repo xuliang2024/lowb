@@ -1,0 +1,10 @@
+{
+  "name": "lowb",
+  "version": "0.1.1",
+  "file": "lowb.mjs",
+  "sha256": "fe89aa7a9d6c656089a356b2350d7233beb82e9b7d0565c4475bf65be09d51ac",
+  "size_bytes": 58201,
+  "commands_count": 21,
+  "runtime": "Node.js >= 18 或 Bun",
+  "updated_at": "2026-12-16T02:06:08.863Z"
+}

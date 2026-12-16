@@ -1,0 +1,30 @@
+{
+  "name": "lowb-portal",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Lowb.cc 行情公开前端与采购 CLI —— AI 账号比价、自助小店榜、API 中转站监测与 90 天历史追踪",
+  "homepage": "https://lowb.cc",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xuliang2024/lowb.git"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11"
+  }
+}

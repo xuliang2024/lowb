@@ -1,0 +1,52 @@
+name: Bug 报告
+description: 反馈 Lowb.cc 公开前端或 lowb CLI 的异常与显示问题
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: 问题描述
+      description: 简明描述你遇到了什么问题。
+    validations:
+      required: true
+  - type: dropdown
+    id: scope
+    attributes:
+      label: 所属范围
+      options:
+        - 线上主站前端 (lowb.cc)
+        - 本地开源前端 (Demo / API 模式)
+        - Lowb CLI / Agent Skill
+        - 移动端适配 / 样式
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      placeholder: |
+        1. 打开页面 / 执行命令 ...
+        2. 点击 / 筛选 ...
+        3. 出现异常 ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望表现与实际结果
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: 相关页面链接（可选）
+      placeholder: https://lowb.cc/...
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 提交前确认
+      options:
+        - label: 我已确认未在内容中粘贴 API Key、Cookie、密码或其他敏感信息
+          required: true

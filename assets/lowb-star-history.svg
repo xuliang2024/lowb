@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 460" width="960" height="460" role="img" aria-label="Lowb.cc Star History">
+  <defs>
+    <linearGradient id="lowbArea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#227bff" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#227bff" stop-opacity="0.02" />
+    </linearGradient>
+  </defs>
+  <rect width="960" height="460" rx="14" fill="#ffffff" stroke="#e2e8f0" />
+  <text x="76" y="38" fill="#0f172a" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="18" font-weight="700">Lowb.cc Star History</text>
+  <text x="924" y="38" text-anchor="end" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="13">xuliang2024/lowb · Updated 2026-12-16</text>
+  <g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">
+    <line x1="76" y1="396.0" x2="924" y2="396.0" stroke="#e2e8f0" stroke-dasharray="4 4" />
+    <text x="64" y="400.0" text-anchor="end" fill="#64748b" font-size="12">0</text>
+    <line x1="76" y1="314.0" x2="924" y2="314.0" stroke="#e2e8f0" stroke-dasharray="4 4" />
+    <text x="64" y="318.0" text-anchor="end" fill="#64748b" font-size="12">3</text>
+    <line x1="76" y1="232.0" x2="924" y2="232.0" stroke="#e2e8f0" stroke-dasharray="4 4" />
+    <text x="64" y="236.0" text-anchor="end" fill="#64748b" font-size="12">5</text>
+    <line x1="76" y1="150.0" x2="924" y2="150.0" stroke="#e2e8f0" stroke-dasharray="4 4" />
+    <text x="64" y="154.0" text-anchor="end" fill="#64748b" font-size="12">8</text>
+    <line x1="76" y1="68.0" x2="924" y2="68.0" stroke="#e2e8f0" stroke-dasharray="4 4" />
+    <text x="64" y="72.0" text-anchor="end" fill="#64748b" font-size="12">10</text>
+    <path d="M76.0,396.0 L924.0,396.0 L924.0,396.0 L76.0,396.0 Z" fill="url(#lowbArea)" />
+    <path d="M76.0,396.0 L924.0,396.0" fill="none" stroke="#227bff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+    <circle cx="924.0" cy="396.0" r="4.5" fill="#227bff" stroke="#ffffff" stroke-width="2" />
+    <text x="500.0" y="432" text-anchor="middle" fill="#64748b" font-size="12">2026-12-16 · Auto-refreshed daily via GitHub Actions</text>
+  </g>
+</svg>

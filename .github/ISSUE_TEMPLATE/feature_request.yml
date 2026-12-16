@@ -1,0 +1,32 @@
+name: 功能建议
+description: 提出新功能、交互体验优化或 CLI 能力需求
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 使用场景与痛点
+      description: 说明你在什么比价或开发场景下需要这个能力。
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 期望方案
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: 影响模块
+      options:
+        - 商品目录与筛选
+        - 90 天价格走势与异动
+        - 自助小店榜
+        - API 中转站监测
+        - 货源供应商目录
+        - Lowb CLI / Agent Skill
+        - 文档与开源配置
+    validations:
+      required: true
