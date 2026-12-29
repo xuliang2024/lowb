@@ -257,3 +257,8 @@ npm run preview    # 本地预览构建产物
 - 冒充 Lowb.cc 官方服务，或未经授权使用品牌名称、Logo、截图与线上生产数据。
 
 阅读、Fork 或本地研究时，请同时遵守 [DATA_LICENSE.md](./DATA_LICENSE.md) 与 [TRADEMARKS.md](./TRADEMARKS.md)。如需商业授权、数据合作或品牌合作，请通过本仓库 Issues / Discussions 联系维护者。
+
+## 福利活动
+
+- **硅基流动 SiliconFlow**：新用户注册实名共得¥32代金券（认证专享礼¥16活动中心手动领取+邀请券¥16自动到账），活动至2026-12-31，PC端实名。[注册链接（含邀请链接）](https://cloud.siliconflow.cn/i/R9ROBqfm)
+
